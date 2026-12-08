@@ -256,3 +256,6 @@ html body .daynav a:hover .ttl { color: var(--grenat); }
 html body .daynav .lbl { font-family: var(--font-body); font-weight: 600; letter-spacing: .1em; color: var(--grenat); }
 html body .daynav .ttl { font-family: var(--font-heading); color: var(--encre); }
 html body .wrap > footer:not(.ttb-footer) { color: var(--encre-douce); opacity: 1; }
+
+/* Le bandeau pleine largeur ne doit pas créer de défilement horizontal */
+html body { overflow-x: clip; }
