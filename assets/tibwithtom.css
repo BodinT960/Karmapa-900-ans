@@ -1,0 +1,258 @@
+/* Thème « Tom tibétain » : reprend la charte de tibwithtom.com */
+:root {
+  --encre: #221e1a;
+  --encre-douce: #5d554b;
+  --filet: #e2d8c5;
+  --grenat: #7b2232;
+  --grenat-fonce: #651b29;
+  --indigo: #1a2341;
+  --indigo-clair: #c9cedd;
+  --lin: #f1ebdf;
+  --or: #d4aa45;
+  --turquoise: #1d6f68;
+  --papier: #fbf9f5;
+  --font-body: "Source Sans 3", "Noto Serif Tibetan", system-ui, sans-serif;
+  --font-heading: "EB Garamond", "Noto Serif Tibetan", Georgia, serif;
+  --font-tib: "Noto Serif Tibetan", serif;
+}
+
+html body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  color: var(--encre);
+  background: var(--papier);
+  padding: 0;
+}
+
+/* ---------- Barre du site ---------- */
+html body header.ttb-bar {
+  display: block;
+  color: var(--encre);
+  background: var(--papier);
+  border-bottom: 1px solid var(--filet);
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.ttb-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.ttb-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--encre);
+}
+.ttb-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: var(--grenat);
+  color: var(--papier);
+  font-family: var(--font-tib);
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ttb-logo-name {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+}
+.ttb-nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.ttb-nav a {
+  color: var(--encre-douce);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ttb-nav a:hover { color: var(--grenat); }
+
+/* ---------- Pied de page ---------- */
+html body footer.ttb-footer {
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+  border: 0;
+  text-align: left;
+  font-family: var(--font-body);
+  background: var(--indigo);
+  color: var(--indigo-clair);
+  margin-top: 0;
+}
+.ttb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+}
+.ttb-footer .ttb-logo { color: var(--papier); }
+.ttb-footer a { color: var(--or); text-decoration: none; }
+.ttb-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .ttb-nav { display: none; }
+}
+
+/* ---------- Karmapa 900 ans : sommaire et scripts voix off ---------- */
+/* Les animations 16:9 (jour-XX.html) ne sont pas habillées. */
+
+html body {
+  background: var(--papier);
+  color: var(--encre);
+  font-family: var(--font-body);
+  padding: 0;
+}
+
+/* ===== Sommaire (index.html) ===== */
+html body .wrap > header {
+  background: var(--indigo);
+  margin: 0 calc(50% - 50vw) 0;
+  padding: 56px calc(50vw - 50%) 52px;
+}
+html body .wrap:has(> header) { padding-top: 0; }
+html body .eyebrow {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: .2em;
+  font-size: 13px;
+  color: var(--or);
+}
+html body .eyebrow::before {
+  content: "ཀརྨ་པ།";
+  display: block;
+  font-family: var(--font-tib);
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+  margin-bottom: 10px;
+}
+html body .wrap > header h1 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--papier);
+}
+html body .lede { color: var(--indigo-clair); font-size: 17px; }
+html body .lede b { color: var(--papier); }
+html body .rule { background: var(--filet); opacity: 1; margin: 40px 0 28px; }
+
+html body .row {
+  background: #fff;
+  border: 1px solid var(--filet);
+  border-left: 3px solid var(--dot, var(--grenat));
+  border-radius: 4px;
+}
+html body .num { font-family: var(--font-heading); color: var(--grenat); }
+html body .row.ready .num { color: var(--grenat); }
+html body .title { font-family: var(--font-heading); color: var(--encre); }
+html body .status { color: var(--encre-douce); }
+html body .status.ready { color: var(--turquoise); font-weight: 600; }
+html body .links a {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: none;
+  font-size: 14px;
+  color: var(--grenat);
+  border-color: var(--grenat);
+  border-radius: 4px;
+}
+html body .links a:hover { background: var(--grenat); color: var(--papier); border-color: var(--grenat); }
+html body .wrap > footer { color: var(--encre-douce); }
+html body .wrap > footer a { color: var(--grenat); }
+
+/* ===== Scripts voix off (jour-XX-…-script.html) ===== */
+html body .hero { background: var(--indigo); }
+html body .hero-scrim {
+  background: linear-gradient(180deg, rgba(26, 35, 65, .25) 0%, rgba(26, 35, 65, .7) 60%, var(--indigo) 100%);
+}
+html body .hero-tib {
+  font-family: var(--font-tib);
+  color: var(--or);
+  font-size: 26px;
+  opacity: 1;
+  letter-spacing: 0;
+}
+html body .kicker { color: var(--or); }
+html body .daycount { color: var(--indigo-clair); font-family: var(--font-body); opacity: 1; }
+html body .daycount b { color: var(--or); }
+html body .tag-script {
+  font-family: var(--font-body);
+  font-weight: 600;
+  background: var(--or);
+  color: var(--indigo);
+  border-radius: 4px;
+}
+html body .hero-title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--papier);
+}
+html body .motif { color: var(--or); }
+
+html body .meta-bar { color: var(--encre-douce); opacity: 1; border-bottom-color: var(--filet); }
+html body .meta-bar b { color: var(--grenat); }
+html body .script {
+  font-family: var(--font-heading);
+  color: var(--encre);
+}
+html body .script p:first-of-type::first-letter { color: var(--grenat); }
+html body .script .mark { color: var(--or); opacity: 1; }
+
+html body .teaser-box {
+  background: var(--lin);
+  border: 0;
+  border-left: 3px solid var(--or);
+  border-radius: 4px;
+}
+html body .teaser-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--grenat);
+}
+html body .teaser-text { font-family: var(--font-heading); color: var(--encre); opacity: 1; }
+
+html body .nav-links a {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: none;
+  font-size: 14px;
+  color: var(--grenat);
+  border-color: var(--grenat);
+  border-radius: 4px;
+}
+html body .nav-links a:hover { background: var(--grenat); color: var(--papier); border-color: var(--grenat); }
+html body .nav-links a.primary { background: var(--grenat); color: var(--papier); border-color: var(--grenat); }
+html body .nav-links a.primary:hover { background: var(--grenat-fonce); color: var(--papier); opacity: 1; }
+
+html body .daynav { border-top-color: var(--filet); }
+html body .daynav a { color: var(--encre); opacity: 1; }
+html body .daynav a:hover .ttl { color: var(--grenat); }
+html body .daynav .lbl { font-family: var(--font-body); font-weight: 600; letter-spacing: .1em; color: var(--grenat); }
+html body .daynav .ttl { font-family: var(--font-heading); color: var(--encre); }
+html body .wrap > footer:not(.ttb-footer) { color: var(--encre-douce); opacity: 1; }
